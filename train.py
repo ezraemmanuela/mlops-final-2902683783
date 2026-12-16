@@ -6,7 +6,7 @@ from sklearn.metrics import accuracy_score, f1_score
 from sklearn.model_selection import train_test_split
 
 FEATURES = ["air_temp_k","process_temp_k","rotational_speed_rpm","torque_nm","tool_wear_min"]
-BEST_CFG = dict(n_estimators=50, max_depth=10, random_state=42)
+BEST_CFG = dict(n_estimators=50, max_depth=2, random_state=42)
 
 
 def load_data(path="data/ai4i2020.csv"):
